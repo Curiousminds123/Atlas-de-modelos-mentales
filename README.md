@@ -4,7 +4,7 @@
 
 ## Ver en línea
 
-Si activas GitHub Pages (Settings → Pages → *Deploy from a branch* → `main` / raíz), el atlas quedará publicado en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`.
+[Abrir el Atlas de modelos mentales](https://curiousminds123.github.io/Atlas-de-modelos-mentales/)
 
 ## Archivos
 
